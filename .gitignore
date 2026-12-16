@@ -15,3 +15,7 @@ npm-debug.log*
 Thumbs.db
 
 # Catatan: package-lock.json TIDAK di-ignore agar build reproducible
+
+# Laporan
+/Laporan_Praktikum_Minggu13_Abimanyu_Putra_Pratama.docx
+/LAPORAN.md
